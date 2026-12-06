@@ -238,12 +238,6 @@ if __name__ == "__main__":
     main()
 
 
-
-
-
-
-
-
 # Source of the data:
 # https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116267
 
@@ -254,6 +248,3 @@ if __name__ == "__main__":
 
 # RUN MAIN
 # python -u "c:\Users\pc\Desktop\octavius\backend\main.py"
-
-
-
