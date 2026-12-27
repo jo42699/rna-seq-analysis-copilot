@@ -187,9 +187,9 @@ def run_pipeline(counts_path, job_id, verbose=None):
             100,
         )
 
-        # ---------------------------------------------------------
+ 
         # 4. VISUALIZATION
-        # ---------------------------------------------------------
+      
         state.update_workflow(
             job_id,
             "visualization",

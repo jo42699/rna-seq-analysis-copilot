@@ -18,7 +18,6 @@ from app.agents.llm_agent import run_llm_agent
 from app.agents.literature_agent import run_literature_agent
 from app.pipeline import run_pipeline
 
-
 #routes
 from app.api.report import router as report_router
 from app.api.stats import router as stats_router
@@ -78,7 +77,6 @@ def main():
     print("=== RNA-seq Summary ===")
     print(f"Genes: {summary['num_genes']}")
     print(f"Samples: {summary['num_samples']}")
-
     print("\nTotal counts per sample:")
     for sample, total in summary["sample_totals"].items():
         print(f"  {sample}: {total}")
@@ -216,10 +214,6 @@ def main():
     print(json.dumps(report["llm_output"], indent=4))
 
 
-
-
-
-    
     # Literature Agent (WEB + AI) -- pubmed
    
     print("\nCalling Literature agent (PubMed + AI ranking)...")
