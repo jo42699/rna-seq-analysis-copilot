@@ -105,6 +105,10 @@ Start the FastAPI server:
 python -m uvicorn main:app --reload
 ```
 
+
+
+
+
 The backend should now be running locally.
 
 ---
